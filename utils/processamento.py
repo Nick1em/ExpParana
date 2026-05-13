@@ -57,6 +57,6 @@ def cria_data(dados):
 
     return dados
 
-dados = carrega_dados()
+#dados = carrega_dados()
 
-print(dados.columns.tolist()) 
+#print(dados.columns.tolist()) 
