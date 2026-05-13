@@ -1,0 +1,3 @@
+dados/EXP_*.csv
+.venv/
+__pycache__/
